@@ -1,0 +1,66 @@
+---
+title: "Week 10: Logistic Regression"
+format: html
+---
+
+## The GLM Solution
+
+Generalized linear model
+
+i.e. Deadly disease = genetics + exposure + age
+
+Binary - 0: you don't have the disease, 1: you have the disease
+
+### Link Function
+
+Link(g) - map outcome to our predictors
+
+Without breaking the boundary rules
+
+Inverse Link($g^-1$): Map Predictors to our outcome
+
+Turn a mathematical score into real-world predictions
+
++----------+----------------------+-------------------------+---------------+------------------+
+| Model    | Random component (y) | Bounded expected values | Link Function | Inverse Link     |
++==========+======================+=========================+===============+==================+
+| Logistic | Binomial             | Probability Pε(0,1)     | Logit Link    | g^-1^            |
+|          |                      |                         |               |                  |
+|          |                      |                         | ln(P/1-P)     | sigmoid function |
+|          |                      |                         |               |                  |
+|          |                      |                         |               | e^n^ /1+e^n^     |
++----------+----------------------+-------------------------+---------------+------------------+
+| Poisson  | Poisson              | ε(0, infinity)          | Log link      | e^n^             |
+|          |                      |                         |               |                  |
+|          |                      |                         | log($\mu$)    |                  |
++----------+----------------------+-------------------------+---------------+------------------+
+
+Probability (p)
+
+Odds: p / 1 - p
+
+Log Odds / Logit Link. — ln(p/1-p) — $\beta_0$ + $\beta_1x_1$
+
+p = e^z^ /1 + e^z^ = 1 + e^-z^
+
+z =$\beta_0$ + $\beta_1x_1$
+
+If z \> 0 then p \> 50% risk
+
+If z \< 0 then p \< 50% risk
+
+z = 0 then 50% Risk
+
+The S-curve sigmoid
+
+Sensitivity = True Positive / (True Positive + False Negative)
+
+of all the people who had the disease, how many did we catch
+
+Specificity = True Negative / (True Negative + False Positive)
+
+of all the people who didn't have the disease, how many did we correctly leave alone
+
+Precision = True Positive / (True Positive + False Positive)
+
+of all of our predicted people, how many were actually sick

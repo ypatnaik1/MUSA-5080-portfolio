@@ -1,0 +1,12 @@
+---
+title: "Week 9: Predictive Policing + the Poisson Model"
+date: "October 30, 2026"
+
+format: html
+---
+
+If a model learns from police, what is it actually learning?
+
+- It could cause a positive feedback loop, since more crimes will be reported if you put more effort into capturing it with higher police presence at the predicted area.
+
+- 
