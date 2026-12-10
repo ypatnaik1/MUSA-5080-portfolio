@@ -389,7 +389,7 @@ For Use B, I'd recommend  a threshold of 0.4. Unlike Use A, being incorrectly cl
 
 The results from Part 5 show a noticeable difference in false positive rates between Black and white parolees. At a threshold of 0.5, the false positive rate for Black parolees was 59.25%, compared to 49.33% for white parolees. This is interesting considering that the actual rearrest rates were fairly similar between the two groups, at 58.16% and 56.40% respectively. Even though race was not included in the model, there was still a difference of nearly 10 percentage points in false positive rates. Other variables that I included in the model, such as age and prior arrests, may have different distributions depending on race. So just because race is not included as a predictor does not necessarily mean the model is race blind.
 
-Between the two uses, I believe the model has more potential for Use B. Another factor the department should consider is that we are predicting the probability of rearrest, which is not necessarily the same as predicting whether someone will commit another crime. An individual's level of supervision should not be determined solely based on the results of this model.
+Between the two uses, I believe the model has more potential for Use B. Another factor the department should consider is that we are predicting the probability of rearrest, which is not necessarily the same as predicting whether someone will commit another crime. An individual's level of supervision should be determined solely based on the results of this model.
 
 I would not deploy this model for Use A unless the department can address the racial disparities found in the analysis and demonstrate that additional supervision actually reduces rearrests.
 

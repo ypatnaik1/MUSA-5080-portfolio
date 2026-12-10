@@ -1,7 +1,7 @@
 project:
   type: website
   output-dir: docs
-  execute-dir: project
+  execute-dir: file
 
 website:
   title: "Yogi Patnaik - MUSA 5080 Portfolio"
