@@ -1,8 +1,8 @@
 ---
 title: "Assignment 6: Parole Reform"
-subtitle: "MUSA 5080 · Fall 2026"
+subtitle: "MUSA 5080"
 author: "Yogi Patnaik"
-date: today
+date: "November 25, 2026"
 format:
   html:
     code-fold: show
